@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ======================================
+   GLOBAL RESET (MANDATORY FOR 3D CANVAS)
+   ====================================== */
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-snap-type: y proximity;
+  scroll-padding-top: 4.5rem;
+}
+
+/* Prevent horizontal overflow */
+body {
+  overflow-x: hidden;
+  background-color: #020617; /* slate-950 fallback */
+  @apply text-slate-100 antialiased;
+}
+
+/* ======================================
+   LAYOUT UTILITIES
+   ====================================== */
+.section {
+  @apply py-24 px-6 md:px-16 lg:px-20 max-w-7xl mx-auto;
+}
+
+.hero-section {
+  @apply min-h-screen px-6 md:px-16;
+}
+
+.card {
+  @apply bg-slate-900/90 backdrop-blur-sm rounded-2xl p-6 border border-slate-800
+         hover:border-teal-400 transition duration-300;
+}
+
+/* ======================================
+   ANIMATIONS
+   ====================================== */
+@keyframes scaleIn {
+  from {
+    transform: scale(0.92);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-scaleIn {
+  animation: scaleIn 0.22s ease-out;
+}
+
+section {
+  scroll-snap-align: start;
+}

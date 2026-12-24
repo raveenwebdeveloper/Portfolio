@@ -1,0 +1,20 @@
+{
+  "name": "Raveen Poonia — Full-Stack Portfolio",
+  "short_name": "Raveen PWA",
+  "description": "React PWA + Node.js + Express + PostgreSQL portfolio and unified platform showcase by Raveen Poonia.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#020617",
+  "theme_color": "#0d9488",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
