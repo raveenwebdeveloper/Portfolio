@@ -1,7 +1,7 @@
 const EMAIL = "raveenwebdeveloper@gmail.com";
 const PHONE_DISPLAY = "+91 86963 62498";
 const PHONE_HREF = "tel:+918696362498";
-const WEBSITE = "https://raveenwebdeveloper.com";
+const WEBSITE = "https://portfolio-umber-phi-x5nk1402nb.vercel.app";
 const GITHUB_URL = "https://github.com/raveenwebdeveloper";
 const LINKEDIN_URL = "https://www.linkedin.com/in/raveen-poonia-2b81b8458";
 
@@ -29,7 +29,7 @@ export default function Contact() {
           <span className="text-teal-400 text-xl" aria-hidden="true">🌐</span>
           <div>
             <p className="text-xs text-slate-400">Website</p>
-            <p className="text-white font-medium">raveenwebdeveloper.com</p>
+            <p className="text-white font-medium">portfolio-umber-phi-x5nk1402nb.vercel.app</p>
           </div>
         </a>
 
