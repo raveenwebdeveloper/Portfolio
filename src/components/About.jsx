@@ -50,8 +50,9 @@ export default function About() {
         <p className="text-slate-400 leading-relaxed mb-8">
           Every project is built with strict TypeScript checks, role-based
           access control, audit logging, clean Git history, and verified
-          As-Built v2.0 BRD &amp; DFD documentation ready for engineering teams
-          and production handover.
+          As-Built v2.0 BRD &amp; DFD documentation — with flagship platforms
+          shipped across Web (PWA), Android (.apk via PWABuilder TWA), and
+          Windows Desktop (.exe via Electron &amp; electron-builder).
         </p>
       </div>
 

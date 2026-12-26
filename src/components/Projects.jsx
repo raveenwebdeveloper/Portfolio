@@ -9,14 +9,15 @@ const PROJECTS = [
     title: "My Business — Multi-Business Operations Platform",
     category: "Flagship Full-Stack PWA · Accounting & Payments",
     metrics: "42 APIs · 23 PostgreSQL Tables · 4 Roles",
+    platforms: ["Web PWA", "Android APK", "Windows EXE"],
     image: businessBanner,
     desc: "Production-grade unified platform managing Hotel, Dharmkanta (weighbridge), and Shop (Kiraya) operations under one role-isolated Owner console with full auditability.",
     highlights: [
       "Hotel daily accounts, staff salary history & payroll allocations; Dharmkanta ₹20–₹300 vehicle rate counts & weighment slips.",
       "Shop rent ledgers, electricity meter readings, Razorpay QR webhooks, and PhonePe manual proof verification with printable receipts.",
-      "Argon2id auth, HTTP-only sessions, split-screen login, refresh-persistent routing, live 60s KPIs & Owner analytics.",
+      "Shipped as live Web PWA, fullscreen Android APK (PWABuilder TWA + assetlinks.json), and Windows NSIS desktop installer (.exe via Electron).",
     ],
-    stack: ["React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Razorpay"],
+    stack: ["React", "TypeScript", "Node.js", "PostgreSQL", "Electron", "Android APK"],
     liveUrl: import.meta.env.VITE_MY_BUSINESS_URL || "https://my-business-app-thsj.onrender.com",
     liveLabel: "Open Login",
     github: "https://github.com/raveenwebdeveloper/My-Business",
@@ -31,14 +32,15 @@ const PROJECTS = [
     title: "Bulk Sender Software — WhatsApp Automation",
     category: "Real-Time Messaging · Campaign Queue Engine",
     metrics: "37 APIs · 10 PostgreSQL Tables · Socket.IO + Baileys",
+    platforms: ["Web PWA", "Android APK", "Windows EXE · Real WA"],
     image: bulkMsg,
-    desc: "Enterprise WhatsApp bulk messaging and campaign automation PWA featuring real QR pairing, crash-safe background delivery, rich media attachments, and bilingual EN/HI UI.",
+    desc: "Enterprise WhatsApp bulk messaging and campaign automation platform featuring real QR pairing, crash-safe background delivery, rich media attachments, and bilingual EN/HI UI.",
     highlights: [
       "Live WhatsApp Web pairing via Baileys & QR codes with real-time Socket.IO delivery progress and operator presence.",
-      "Crash-safe PostgreSQL worker using FOR UPDATE SKIP LOCKED leasing, throttling, retries, one-click rerun & CSV export.",
-      "Image, Video (≤20 MB) & PDF attachments (magic-byte validated), PDF/Excel/CSV group imports, opt-out suppression & dark mode.",
+      "Crash-safe PostgreSQL worker (FOR UPDATE SKIP LOCKED), PDF/Excel/CSV imports, ≤20 MB media validation, opt-out compliance & CSV export.",
+      "Windows desktop (.exe) bundles the local Node/Express + Baileys engine via Electron for real PC WhatsApp sending with persistent AppData sessions.",
     ],
-    stack: ["React", "TypeScript", "Node.js", "Socket.IO", "Baileys", "PostgreSQL"],
+    stack: ["React", "TypeScript", "Socket.IO", "Baileys", "Electron", "Android APK"],
     liveUrl: import.meta.env.VITE_SOFTWARE_URL || "https://bulk-sender-app.onrender.com",
     liveLabel: "Open Login",
     github: "https://github.com/raveenwebdeveloper/Bulk-Sender-Software",
@@ -53,14 +55,15 @@ const PROJECTS = [
     title: "Library Management System — 3-Role Portal",
     category: "Role-Based Enterprise PWA · Operations & Finance",
     metrics: "48 APIs · 14 PostgreSQL Tables · Strict RBAC",
+    platforms: ["Web PWA", "Android APK", "Windows EXE"],
     image: libraryImg,
     desc: "End-to-end library operations suite enforcing strict separation between Owner/Admin, Librarian, and Student workflows across inventory, borrowing, fees, and expenses.",
     highlights: [
       "Book pricing, issue/due date approval ranges, return date tracking, damage stock deductions & automatic ₹10/day late fines.",
-      "Librarian-to-Admin stock orders (sent qty & price variance), monthly/yearly fees (Cash/Online + Left/Rejoin) & expense review modal.",
-      "Shared feedback board with role-guarded replies/delete, reset-token password recovery, user disable/delete & refresh persistence.",
+      "Librarian-to-Admin stock orders, monthly/yearly fees (Cash/Online + Left/Rejoin), expense review & shared feedback board.",
+      "Shipped across Web PWA, fullscreen Android APK (PWABuilder TWA + assetlinks.json), and Windows NSIS desktop software (.exe via Electron).",
     ],
-    stack: ["React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Argon2id"],
+    stack: ["React", "TypeScript", "Node.js", "PostgreSQL", "Electron", "Android APK"],
     liveUrl: import.meta.env.VITE_LIBRARY_URL || "https://library-app-thwu.onrender.com",
     liveLabel: "Open Login",
     github: "https://github.com/raveenwebdeveloper/Library",
@@ -75,6 +78,7 @@ const PROJECTS = [
     title: "Food Card — Digital Menu & Ordering Panel",
     category: "E-Commerce PWA · Staff CRUD & Sales Analytics",
     metrics: "21 APIs · 9 PostgreSQL Tables · ACID Checkout",
+    platforms: ["Web PWA"],
     image: foodAdmin,
     desc: "Modern orange-and-crimson food ordering dashboard combining fast customer browsing, live cart calculations, transactional checkout, order queue fulfillment, and owner reporting.",
     highlights: [
@@ -115,9 +119,11 @@ export default function Projects() {
         Featured Projects
       </h2>
       <p className="text-slate-400 text-center max-w-2xl mx-auto mb-14 text-sm sm:text-base">
-        Four end-to-end production-style PWAs built with React, TypeScript,
-        Node.js/Express, and PostgreSQL — each live 24×7 with safe demo logins,
-        GitHub source code, and As-Built v2.0 BRD &amp; DFD documentation.
+        Four end-to-end production-style apps built with React, TypeScript,
+        Node.js/Express, and PostgreSQL — live 24×7 with safe demo logins,
+        GitHub source code, and v2.0 BRD &amp; DFD docs. Three flagship platforms
+        also ship as fullscreen Android APKs (PWABuilder TWA) and Windows PC
+        installers (.exe via Electron).
       </p>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -145,6 +151,18 @@ export default function Projects() {
                 <p className="text-xs font-medium text-teal-300/90 mt-1.5">
                   {p.metrics}
                 </p>
+
+                {/* Shipped Platforms */}
+                <div className="flex flex-wrap gap-1.5 mt-2.5">
+                  {p.platforms.map((plat) => (
+                    <span
+                      key={plat}
+                      className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-teal-500/10 border border-teal-500/35 text-teal-200"
+                    >
+                      {plat}
+                    </span>
+                  ))}
+                </div>
 
                 <p className="text-slate-300 text-sm mt-3 leading-relaxed">
                   {p.desc}

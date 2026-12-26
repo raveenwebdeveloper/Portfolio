@@ -45,13 +45,14 @@ export default function Skills() {
       "Printable Receipts",
       "Pino Logging",
     ],
-    "Engineering & Delivery": [
+    "Mobile, Desktop & Delivery": [
+      "PWABuilder (Android APK / AAB)",
+      "TWA & Digital Asset Links",
+      "Electron Desktop (.exe)",
+      "electron-builder (NSIS)",
+      "Render, Neon & Vercel",
       "Git & GitHub",
       "BRD & DFD Authoring",
-      "Legacy Migration & Refactor",
-      "Dead Code Cleanup",
-      "Production Build QA",
-      "JavaScript & SQL",
     ],
   };
 
