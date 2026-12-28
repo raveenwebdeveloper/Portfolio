@@ -110,7 +110,7 @@ const PROJECTS = [
     title: "ABC Shopping — Multi-Vendor E-Commerce Marketplace",
     category: "Multi-Vendor Marketplace · Payments & Live GPS",
     metrics: "66 APIs · 21 PostgreSQL Tables · 6 Roles",
-    platforms: ["Web App (JS)", "Online-Only", "Local Build"],
+    platforms: ["Web App (JS)", "Live 24×7", "Online-Only"],
     image: abcShoppingBanner,
     desc: "Full-stack single + multi-vendor marketplace built in pure JavaScript (React 19, Node.js/Express, PostgreSQL) from balanced BRD v1.4 & DFD v2.0 specs — featuring PhonePe/COD verification, live delivery GPS tracking, returns, and GST invoicing.",
     highlights: [
@@ -119,14 +119,15 @@ const PROJECTS = [
       "Live delivery boy GPS map tracking (OpenStreetMap + breadcrumbs), 4-digit Delivery POD OTP & photo proof, 10% seller commission ledger, KYC/UPI payout profile, CSV reports & sanitized DB backup.",
     ],
     stack: ["JavaScript", "React 19", "Node.js", "Express", "PostgreSQL", "Live GPS"],
-    statusNote: "Render + Neon Ready",
+    liveUrl: "https://abc-shopping-marketplace.onrender.com",
+    liveLabel: "Open Live",
     github: "https://github.com/raveenwebdeveloper/E-commerce-Marketplace",
   },
   {
     title: "ChatPulse — Zero-SaaS WhatsApp Web Clone",
     category: "Real-Time Messaging · Native SSE & Moderation",
     metrics: "20/20 Smoke Tests · D1–D10 Schema · Native SSE (<50ms)",
-    platforms: ["Web PWA", "Zero-SaaS", "Render Ready"],
+    platforms: ["Web PWA", "Zero-SaaS", "Live 24×7"],
     image: chatpulseImg,
     desc: "Authentic dark-mode WhatsApp Web clone engineered with zero Pusher, Firebase, or Redis fees — powered by Node.js native Server-Sent Events (SSE), blue double-ticks, typing indicators, groups, 24h Status, and full moderation.",
     highlights: [
@@ -135,14 +136,15 @@ const PROJECTS = [
       "Strict BR-001 membership isolation, two-way user block, Abuse Reports, Admin kill-switch with reason, printable invoices, HMAC webhooks & GDPR JSON export.",
     ],
     stack: ["JavaScript", "React 19", "Node.js", "SSE", "PostgreSQL", "PWA"],
-    statusNote: "Render + Neon Ready",
+    liveUrl: "https://chatpulse-whatsapp-clone.onrender.com",
+    liveLabel: "Open Live",
     github: "https://github.com/raveenwebdeveloper/WhatsApp-Clone",
   },
   {
     title: "InstaPulse — Zero-SaaS Instagram Clone",
     category: "Social Media SaaS · Feed, Reels & Stories",
     metrics: "20/20 Smoke Tests · D1–D10 Schema · Magic-Byte Media",
-    platforms: ["Web PWA", "Zero-SaaS", "Render Ready"],
+    platforms: ["Web PWA", "Zero-SaaS", "Live 24×7"],
     image: instapulseImg,
     desc: "Full-stack Instagram-style creator platform with algorithmic feed, Reels, 24h Stories, threaded nested comments, direct messages, private accounts, and Admin D10 audit governance.",
     highlights: [
@@ -151,14 +153,15 @@ const PROJECTS = [
       "Creator API keys, email verification banner, account deletion, Admin abuse moderation & immutable D10 audit trail.",
     ],
     stack: ["JavaScript", "React 19", "Node.js", "Express", "PostgreSQL", "PWA"],
-    statusNote: "Render + Neon Ready",
+    liveUrl: "https://instapulse-instagram-clone.onrender.com",
+    liveLabel: "Open Live",
     github: "https://github.com/raveenwebdeveloper/Instagram-Clone",
   },
   {
     title: "SeekSphere — Zero-SaaS BM25 Search Engine",
     category: "Search Infrastructure · Crawler & Ranking API",
     metrics: "24/24 Smoke Tests · Zero-TOCTOU Crawler · RLS Policies",
-    platforms: ["Web App (JS)", "Zero-SaaS", "Render Ready"],
+    platforms: ["Web App (JS)", "Zero-SaaS", "Live 24×7"],
     image: seeksphereImg,
     desc: "Self-hosted search-as-a-service engine featuring custom BM25 ranking, SSRF-hardened DNS-pinned web crawler, canonical URL extraction, synonym expansion, and zero-log privacy mode.",
     highlights: [
@@ -167,14 +170,15 @@ const PROJECTS = [
       "Multi-tenant RLS helpers, plan retention clamps, scoped API keys, billing usage breakdown & full D10 audit trail.",
     ],
     stack: ["JavaScript", "React 19", "Node.js", "BM25", "PostgreSQL", "RLS"],
-    statusNote: "Render + Neon Ready",
+    liveUrl: "https://seeksphere-saas.onrender.com",
+    liveLabel: "Open Live",
     github: "https://github.com/raveenwebdeveloper/SeekSphere",
   },
   {
     title: "MindPilot AI — Zero-SaaS AI Agents & RAG Platform",
     category: "AI Infrastructure · RAG & Approval-Gated Tools",
     metrics: "Zero-Key Local Engine · TF-IDF RAG · Trace Viewer",
-    platforms: ["Web App (JS)", "Zero-SaaS", "Render Ready"],
+    platforms: ["Web App (JS)", "Zero-SaaS", "Live 24×7"],
     image: mindpilotImg,
     desc: "Multi-tenant AI agent studio with a custom zero-key local reasoning engine (plus plug-and-play OpenAI adapter), TF-IDF cosine RAG retrieval, persistent memory, and traceable tool execution.",
     highlights: [
@@ -183,14 +187,15 @@ const PROJECTS = [
       "Interactive execution trace popup (steps & citations), memory editor, team RBAC with last-owner protection & Admin cleanup.",
     ],
     stack: ["JavaScript", "React 19", "Node.js", "RAG", "PostgreSQL", "AI Agents"],
-    statusNote: "Render + Neon Ready",
+    liveUrl: "https://mindpilot-ai-saas.onrender.com",
+    liveLabel: "Open Live",
     github: "https://github.com/raveenwebdeveloper/MindPilot-AI",
   },
   {
     title: "FlashKV — Zero-SaaS Redis-Compatible KV Store",
     category: "Database Systems · RESP2 TCP Server & Console",
     metrics: "RESP2 TCP :6380 · Slowlog & Live Connections · Metering",
-    platforms: ["Web Console", "RESP2 TCP", "Render Ready"],
+    platforms: ["Web Console", "RESP2 TCP", "Live 24×7"],
     image: flashkvImg,
     desc: "In-memory Redis-compatible key-value store speaking the real RESP2 wire protocol over TCP (:6380) alongside a multi-tenant web management console, snapshots, IP allowlists, and quota metering.",
     highlights: [
@@ -199,14 +204,15 @@ const PROJECTS = [
       "Binary snapshot download/delete, usage_records billing metering, 1-click redis-cli command copy & PostgreSQL control plane.",
     ],
     stack: ["JavaScript", "Node.js", "RESP2 TCP", "React 19", "PostgreSQL", "Caching"],
-    statusNote: "Render + Neon Ready",
+    liveUrl: "https://flashkv-saas.onrender.com",
+    liveLabel: "Open Live",
     github: "https://github.com/raveenwebdeveloper/FlashKV",
   },
   {
     title: "DataCore DB — Zero-SaaS Relational Database & SQL Console",
     category: "Database Engineering · SQL Engine & Atomic Backups",
     metrics: "10k-Row Benchmarked · Atomic Restore · RLS Template",
-    platforms: ["Web Console", "Zero-SaaS", "Render Ready"],
+    platforms: ["Web Console", "Zero-SaaS", "Live 24×7"],
     image: datacoreImg,
     desc: "Multi-tenant database-as-a-service featuring a custom SQL engine (CRUD, LIMIT/OFFSET, PK checks, EXPLAIN), query timeout guard, atomic staging backup restore, and RBAC key rotation.",
     highlights: [
@@ -215,14 +221,15 @@ const PROJECTS = [
       "API key rotation, team role/revoke controls, Admin plan override + TTL cleanup, defense-in-depth RLS & 10k-row benchmark script.",
     ],
     stack: ["JavaScript", "React 19", "Node.js", "SQL Engine", "PostgreSQL", "RLS"],
-    statusNote: "Render + Neon Ready",
+    liveUrl: "https://datacore-db-saas.onrender.com",
+    liveLabel: "Open Live",
     github: "https://github.com/raveenwebdeveloper/DataCore-DB",
   },
   {
     title: "CodeForge — Zero-SaaS C Compiler Studio & Sandbox",
     category: "Developer Tools · Pure-JS C VM & Web IDE",
     metrics: "Multi-File Headers · Syntax Highlight · Printable Invoices",
-    platforms: ["Web IDE", "PWA", "Render Ready"],
+    platforms: ["Web IDE", "PWA", "Live 24×7"],
     image: codeforgeImg,
     desc: "Browser-based C compiler and sandboxed execution platform with syntax-highlighted Web IDE, clickable diagnostic jump, multi-file #include support, credit-refund ledger, and team workspaces.",
     highlights: [
@@ -231,14 +238,15 @@ const PROJECTS = [
       "Email verification, password reset, team invites/roles, BR-003 infra-fail credit refund, GDPR export/delete & Admin abuse tickets.",
     ],
     stack: ["JavaScript", "React 19", "Node.js", "C VM", "PostgreSQL", "PWA"],
-    statusNote: "Render + Neon Ready",
+    liveUrl: "https://codeforge-saas.onrender.com",
+    liveLabel: "Open Live",
     github: "https://github.com/raveenwebdeveloper/CodeForge",
   },
   {
     title: "Ludo Boss — 2–6 Player Board Game (AI Bot & Online)",
     category: "Interactive Web Game · Multi-Board Engine",
     metrics: "2P–6P Boards · Smart AI Bot · Spin Wheel & Themes",
-    platforms: ["Web App (JS)", "Offline Ready", "APK Planned"],
+    platforms: ["Android APK", "Offline Ready", "Capacitor"],
     image: ludoBossImg,
     desc: "Feature-rich Ludo game inspired by classic mobile Ludo design — supporting 2, 3, 4, 5 & 6 players across Square, Pentagon, and Hexagon boards with offline AI Bot, Pass & Play, online rooms, and synthesized SFX.",
     highlights: [
@@ -246,15 +254,16 @@ const PROJECTS = [
       "Corner individual player dice pods with 3D Dice roll, single-die 5P/6P gameplay, smooth token animations, and localStorage save/resume.",
       "Free Spin Wheel rewards, Friend search/add/invite, online turn timer, Match History, Coins/Diamonds wallet & Admin report resolution.",
     ],
-    stack: ["JavaScript", "React 19", "Node.js", "PostgreSQL", "Game Engine", "SVG"],
-    statusNote: "GitHub Live · Offline APK Next",
+    stack: ["JavaScript", "React 19", "Node.js", "PostgreSQL", "Capacitor", "Android APK"],
+    liveUrl: "https://github.com/raveenwebdeveloper/Ludo-Boss/actions",
+    liveLabel: "Download APK",
     github: "https://github.com/raveenwebdeveloper/Ludo-Boss",
   },
 ];
 
 const FILTERS = [
   { key: "all", label: "All Projects (13)" },
-  { key: "live", label: "Live Deployed (4)" },
+  { key: "flagship", label: "Business Flagships (4)" },
   { key: "zerosaas", label: "Zero-SaaS & Clones (9)" },
 ];
 
@@ -264,8 +273,8 @@ export default function Projects() {
   const [filter, setFilter] = useState("all");
 
   const visibleProjects = PROJECTS.filter((p) => {
-    if (filter === "live") return Boolean(p.liveUrl);
-    if (filter === "zerosaas") return !p.liveUrl;
+    if (filter === "flagship") return Boolean(p.demo);
+    if (filter === "zerosaas") return !p.demo;
     return true;
   });
 
@@ -286,10 +295,9 @@ export default function Projects() {
       </h2>
       <p className="text-slate-400 text-center max-w-2xl mx-auto mb-8 text-sm sm:text-base">
         Thirteen full-stack platforms built with React, TypeScript/JavaScript,
-        Node.js/Express, and PostgreSQL — every project backed by BRD &amp; DFD
-        architecture specs. Four flagship apps run live 24×7 (three also ship as
-        Android APKs &amp; Windows .exe installers), plus nine brand-new Zero-SaaS
-        systems &amp; clones pushed to GitHub.
+        Node.js/Express, and PostgreSQL — backed by BRD &amp; DFD specs. Twelve
+        web apps are deployed live 24×7 on Render + Neon, and Ludo Boss ships as
+        a free offline Android APK built with Capacitor + GitHub Actions.
       </p>
 
       <div className="flex flex-wrap justify-center gap-2.5 mb-12">
