@@ -33,7 +33,7 @@ const PROJECTS = [
     downloads: [
       {
         label: "Windows EXE (82 MB)",
-        url: "https://github.com/raveenwebdeveloper/My-Business/releases/download/v1.0.0/My-Business-Setup-1.0.0.exe",
+        url: "https://github.com/raveenwebdeveloper/Portfolio/releases/download/downloads/My-Business-Setup-1.0.0.exe",
         tone: "win",
       },
     ],
