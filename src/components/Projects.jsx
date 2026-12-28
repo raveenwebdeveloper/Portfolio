@@ -3,6 +3,15 @@ import bulkMsg from "../assets/images/bulk msg.jpg";
 import libraryImg from "../assets/images/8.jpg";
 import foodAdmin from "../assets/images/admin-food-card.jpg";
 import businessBanner from "../assets/images/my-business.jpg";
+import abcShoppingBanner from "../assets/images/abc-shopping.jpg";
+import chatpulseImg from "../assets/images/chatpulse.png";
+import instapulseImg from "../assets/images/instapulse.png";
+import seeksphereImg from "../assets/images/seeksphere.png";
+import mindpilotImg from "../assets/images/mindpilot-ai.png";
+import flashkvImg from "../assets/images/flashkv.png";
+import datacoreImg from "../assets/images/datacore-db.png";
+import codeforgeImg from "../assets/images/codeforge.png";
+import ludoBossImg from "../assets/images/ludo-boss.png";
 
 const PROJECTS = [
   {
@@ -97,11 +106,168 @@ const PROJECTS = [
       note: "Menu & Orders Queue access. Owner reports & users remain protected.",
     },
   },
+  {
+    title: "ABC Shopping — Multi-Vendor E-Commerce Marketplace",
+    category: "Multi-Vendor Marketplace · Payments & Live GPS",
+    metrics: "66 APIs · 21 PostgreSQL Tables · 6 Roles",
+    platforms: ["Web App (JS)", "Online-Only", "Local Build"],
+    image: abcShoppingBanner,
+    desc: "Full-stack single + multi-vendor marketplace built in pure JavaScript (React 19, Node.js/Express, PostgreSQL) from balanced BRD v1.4 & DFD v2.0 specs — featuring PhonePe/COD verification, live delivery GPS tracking, returns, and GST invoicing.",
+    highlights: [
+      "Admin-only categories, mandatory product approval gate, multi-image gallery (≤6 photos), variant-level price/discount, HSN & per-item GST slabs, and zero-stock alerts.",
+      "Plug-and-play PhonePe (X-VERIFY / HMAC webhook), SMS/OTP & Email adapters, atomic FOR UPDATE stock lock, auto-restore on failed payment, cancel/refund & Returns/Exchange workflow.",
+      "Live delivery boy GPS map tracking (OpenStreetMap + breadcrumbs), 4-digit Delivery POD OTP & photo proof, 10% seller commission ledger, KYC/UPI payout profile, CSV reports & sanitized DB backup.",
+    ],
+    stack: ["JavaScript", "React 19", "Node.js", "Express", "PostgreSQL", "Live GPS"],
+    statusNote: "Render + Neon Ready",
+    github: "https://github.com/raveenwebdeveloper/E-commerce-Marketplace",
+  },
+  {
+    title: "ChatPulse — Zero-SaaS WhatsApp Web Clone",
+    category: "Real-Time Messaging · Native SSE & Moderation",
+    metrics: "20/20 Smoke Tests · D1–D10 Schema · Native SSE (<50ms)",
+    platforms: ["Web PWA", "Zero-SaaS", "Render Ready"],
+    image: chatpulseImg,
+    desc: "Authentic dark-mode WhatsApp Web clone engineered with zero Pusher, Firebase, or Redis fees — powered by Node.js native Server-Sent Events (SSE), blue double-ticks, typing indicators, groups, 24h Status, and full moderation.",
+    highlights: [
+      "Native SSE hub broadcasts messages, edits, emoji reactions, deletions, typing status, online dots & Sent/Delivered/Read blue ticks in <50ms.",
+      "1-on-1 & Group chats (admin rename/add/remove, pin/mute/archive), quoted replies, starred messages, magic-byte media guard (blocks SVG XSS) & 24h Status photo/video viewer.",
+      "Strict BR-001 membership isolation, two-way user block, Abuse Reports, Admin kill-switch with reason, printable invoices, HMAC webhooks & GDPR JSON export.",
+    ],
+    stack: ["JavaScript", "React 19", "Node.js", "SSE", "PostgreSQL", "PWA"],
+    statusNote: "Render + Neon Ready",
+    github: "https://github.com/raveenwebdeveloper/WhatsApp-Clone",
+  },
+  {
+    title: "InstaPulse — Zero-SaaS Instagram Clone",
+    category: "Social Media SaaS · Feed, Reels & Stories",
+    metrics: "20/20 Smoke Tests · D1–D10 Schema · Magic-Byte Media",
+    platforms: ["Web PWA", "Zero-SaaS", "Render Ready"],
+    image: instapulseImg,
+    desc: "Full-stack Instagram-style creator platform with algorithmic feed, Reels, 24h Stories, threaded nested comments, direct messages, private accounts, and Admin D10 audit governance.",
+    highlights: [
+      "Image/video uploads with magic-byte MIME validation, SHA-256 deduplication, atomic tenant storage quotas (HTTP 413), and post/caption editing.",
+      "Threaded comment replies, likes/saves, Explore & profile grid detail modal, followers/following popups, blocked users management & 1-on-1 DM threads.",
+      "Creator API keys, email verification banner, account deletion, Admin abuse moderation & immutable D10 audit trail.",
+    ],
+    stack: ["JavaScript", "React 19", "Node.js", "Express", "PostgreSQL", "PWA"],
+    statusNote: "Render + Neon Ready",
+    github: "https://github.com/raveenwebdeveloper/Instagram-Clone",
+  },
+  {
+    title: "SeekSphere — Zero-SaaS BM25 Search Engine",
+    category: "Search Infrastructure · Crawler & Ranking API",
+    metrics: "24/24 Smoke Tests · Zero-TOCTOU Crawler · RLS Policies",
+    platforms: ["Web App (JS)", "Zero-SaaS", "Render Ready"],
+    image: seeksphereImg,
+    desc: "Self-hosted search-as-a-service engine featuring custom BM25 ranking, SSRF-hardened DNS-pinned web crawler, canonical URL extraction, synonym expansion, and zero-log privacy mode.",
+    highlights: [
+      "Pure-JS BM25 full-text index with source_type filters (upload/crawl), hashtag facets, tunable field weights & document preview modal.",
+      "Zero-TOCTOU DNS-pinned HTTP crawler blocks private IPs/rebinding and enforces strict body size limits.",
+      "Multi-tenant RLS helpers, plan retention clamps, scoped API keys, billing usage breakdown & full D10 audit trail.",
+    ],
+    stack: ["JavaScript", "React 19", "Node.js", "BM25", "PostgreSQL", "RLS"],
+    statusNote: "Render + Neon Ready",
+    github: "https://github.com/raveenwebdeveloper/SeekSphere",
+  },
+  {
+    title: "MindPilot AI — Zero-SaaS AI Agents & RAG Platform",
+    category: "AI Infrastructure · RAG & Approval-Gated Tools",
+    metrics: "Zero-Key Local Engine · TF-IDF RAG · Trace Viewer",
+    platforms: ["Web App (JS)", "Zero-SaaS", "Render Ready"],
+    image: mindpilotImg,
+    desc: "Multi-tenant AI agent studio with a custom zero-key local reasoning engine (plus plug-and-play OpenAI adapter), TF-IDF cosine RAG retrieval, persistent memory, and traceable tool execution.",
+    highlights: [
+      "Overlapping document chunker (.txt/.md/.json upload), prompt-injection scanner, live retrieval test box & conversation history picker.",
+      "Safe allowlisted tools (knowledge_search, eval-free recursive calculator, policy lookup) and human-approval-gated action drafts.",
+      "Interactive execution trace popup (steps & citations), memory editor, team RBAC with last-owner protection & Admin cleanup.",
+    ],
+    stack: ["JavaScript", "React 19", "Node.js", "RAG", "PostgreSQL", "AI Agents"],
+    statusNote: "Render + Neon Ready",
+    github: "https://github.com/raveenwebdeveloper/MindPilot-AI",
+  },
+  {
+    title: "FlashKV — Zero-SaaS Redis-Compatible KV Store",
+    category: "Database Systems · RESP2 TCP Server & Console",
+    metrics: "RESP2 TCP :6380 · Slowlog & Live Connections · Metering",
+    platforms: ["Web Console", "RESP2 TCP", "Render Ready"],
+    image: flashkvImg,
+    desc: "In-memory Redis-compatible key-value store speaking the real RESP2 wire protocol over TCP (:6380) alongside a multi-tenant web management console, snapshots, IP allowlists, and quota metering.",
+    highlights: [
+      "Real RESP2 TCP server supporting redis-cli, read-only NOPERM enforcement, malformed-frame isolation & live active connections monitor.",
+      "Slowlog viewer, hit/miss/eviction/expiry/OOM telemetry, inline Key Explorer GET/EXPIRE/DEL & memory limit resize.",
+      "Binary snapshot download/delete, usage_records billing metering, 1-click redis-cli command copy & PostgreSQL control plane.",
+    ],
+    stack: ["JavaScript", "Node.js", "RESP2 TCP", "React 19", "PostgreSQL", "Caching"],
+    statusNote: "Render + Neon Ready",
+    github: "https://github.com/raveenwebdeveloper/FlashKV",
+  },
+  {
+    title: "DataCore DB — Zero-SaaS Relational Database & SQL Console",
+    category: "Database Engineering · SQL Engine & Atomic Backups",
+    metrics: "10k-Row Benchmarked · Atomic Restore · RLS Template",
+    platforms: ["Web Console", "Zero-SaaS", "Render Ready"],
+    image: datacoreImg,
+    desc: "Multi-tenant database-as-a-service featuring a custom SQL engine (CRUD, LIMIT/OFFSET, PK checks, EXPLAIN), query timeout guard, atomic staging backup restore, and RBAC key rotation.",
+    highlights: [
+      "Supports SELECT/INSERT/UPDATE/DELETE with LIMIT/OFFSET, primary key uniqueness on UPDATE, dedicated /explain endpoint & timeout guard.",
+      "Race-safe atomic monthly query metering, full storage/table/index/seat quota checks (HTTP 413/429) & staging-folder atomic backup restore.",
+      "API key rotation, team role/revoke controls, Admin plan override + TTL cleanup, defense-in-depth RLS & 10k-row benchmark script.",
+    ],
+    stack: ["JavaScript", "React 19", "Node.js", "SQL Engine", "PostgreSQL", "RLS"],
+    statusNote: "Render + Neon Ready",
+    github: "https://github.com/raveenwebdeveloper/DataCore-DB",
+  },
+  {
+    title: "CodeForge — Zero-SaaS C Compiler Studio & Sandbox",
+    category: "Developer Tools · Pure-JS C VM & Web IDE",
+    metrics: "Multi-File Headers · Syntax Highlight · Printable Invoices",
+    platforms: ["Web IDE", "PWA", "Render Ready"],
+    image: codeforgeImg,
+    desc: "Browser-based C compiler and sandboxed execution platform with syntax-highlighted Web IDE, clickable diagnostic jump, multi-file #include support, credit-refund ledger, and team workspaces.",
+    highlights: [
+      "Pure-JS bounded C subset VM (int/float/char, loops, 1D arrays, recursion, #include \"helper.h\") with zero host execution risk.",
+      "Debounced autosave, C syntax overlay, clickable error-line jump, compile job history, project rename/duplicate & snapshot restore.",
+      "Email verification, password reset, team invites/roles, BR-003 infra-fail credit refund, GDPR export/delete & Admin abuse tickets.",
+    ],
+    stack: ["JavaScript", "React 19", "Node.js", "C VM", "PostgreSQL", "PWA"],
+    statusNote: "Render + Neon Ready",
+    github: "https://github.com/raveenwebdeveloper/CodeForge",
+  },
+  {
+    title: "Ludo Boss — 2–6 Player Board Game (AI Bot & Online)",
+    category: "Interactive Web Game · Multi-Board Engine",
+    metrics: "2P–6P Boards · Smart AI Bot · Spin Wheel & Themes",
+    platforms: ["Web App (JS)", "Offline Ready", "APK Planned"],
+    image: ludoBossImg,
+    desc: "Feature-rich Ludo game inspired by classic mobile Ludo design — supporting 2, 3, 4, 5 & 6 players across Square, Pentagon, and Hexagon boards with offline AI Bot, Pass & Play, online rooms, and synthesized SFX.",
+    highlights: [
+      "Dedicated Home, Mode Select (Online, Offline, Bot AI), Settings (3 board themes: Royal, Wood, Marble + vibration/sound packs) & How to Play screens.",
+      "Corner individual player dice pods with 3D Dice roll, single-die 5P/6P gameplay, smooth token animations, and localStorage save/resume.",
+      "Free Spin Wheel rewards, Friend search/add/invite, online turn timer, Match History, Coins/Diamonds wallet & Admin report resolution.",
+    ],
+    stack: ["JavaScript", "React 19", "Node.js", "PostgreSQL", "Game Engine", "SVG"],
+    statusNote: "GitHub Live · Offline APK Next",
+    github: "https://github.com/raveenwebdeveloper/Ludo-Boss",
+  },
+];
+
+const FILTERS = [
+  { key: "all", label: "All Projects (13)" },
+  { key: "live", label: "Live Deployed (4)" },
+  { key: "zerosaas", label: "Zero-SaaS & Clones (9)" },
 ];
 
 export default function Projects() {
   const [openDemo, setOpenDemo] = useState(null);
   const [copiedKey, setCopiedKey] = useState("");
+  const [filter, setFilter] = useState("all");
+
+  const visibleProjects = PROJECTS.filter((p) => {
+    if (filter === "live") return Boolean(p.liveUrl);
+    if (filter === "zerosaas") return !p.liveUrl;
+    return true;
+  });
 
   const copyValue = async (key, text) => {
     try {
@@ -118,16 +284,33 @@ export default function Projects() {
       <h2 className="text-3xl sm:text-4xl font-bold text-center mb-4 text-white">
         Featured Projects
       </h2>
-      <p className="text-slate-400 text-center max-w-2xl mx-auto mb-14 text-sm sm:text-base">
-        Four end-to-end production-style apps built with React, TypeScript,
-        Node.js/Express, and PostgreSQL — live 24×7 with safe demo logins,
-        GitHub source code, and v2.0 BRD &amp; DFD docs. Three flagship platforms
-        also ship as fullscreen Android APKs (PWABuilder TWA) and Windows PC
-        installers (.exe via Electron).
+      <p className="text-slate-400 text-center max-w-2xl mx-auto mb-8 text-sm sm:text-base">
+        Thirteen full-stack platforms built with React, TypeScript/JavaScript,
+        Node.js/Express, and PostgreSQL — every project backed by BRD &amp; DFD
+        architecture specs. Four flagship apps run live 24×7 (three also ship as
+        Android APKs &amp; Windows .exe installers), plus nine brand-new Zero-SaaS
+        systems &amp; clones pushed to GitHub.
       </p>
 
+      <div className="flex flex-wrap justify-center gap-2.5 mb-12">
+        {FILTERS.map((f) => (
+          <button
+            key={f.key}
+            type="button"
+            onClick={() => setFilter(f.key)}
+            className={`px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border transition ${
+              filter === f.key
+                ? "bg-teal-500 text-slate-950 border-teal-400"
+                : "bg-slate-900/80 text-slate-300 border-slate-700 hover:border-teal-400 hover:text-teal-300"
+            }`}
+          >
+            {f.label}
+          </button>
+        ))}
+      </div>
+
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-        {PROJECTS.map((p) => {
+        {visibleProjects.map((p) => {
           const isOpen = openDemo === p.title;
           return (
             <article
@@ -189,34 +372,44 @@ export default function Projects() {
                 </div>
 
                 {/* Actions */}
-                <div className="flex flex-wrap gap-2.5 mt-6">
-                  <a
-                    href={p.liveUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="text-sm px-4 py-2 bg-teal-500 text-slate-950 rounded-lg hover:bg-teal-400 font-semibold transition"
-                  >
-                    {p.liveLabel} ↗
-                  </a>
-                  <button
-                    type="button"
-                    onClick={() => setOpenDemo(isOpen ? null : p.title)}
-                    className={`text-sm px-3.5 py-2 rounded-lg border font-medium transition ${
-                      isOpen
-                        ? "border-amber-400 bg-amber-400/15 text-amber-200"
-                        : "border-slate-600 text-slate-200 hover:border-teal-400 hover:text-teal-300"
-                    }`}
-                  >
-                    {isOpen ? "Hide Demo" : "Demo Login"}
-                  </button>
-                  <a
-                    href={p.github}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="text-sm px-4 py-2 border border-teal-500 text-teal-300 rounded-lg hover:bg-teal-500 hover:text-slate-950 font-medium transition"
-                  >
-                    GitHub
-                  </a>
+                <div className="flex flex-wrap gap-2.5 mt-6 items-center">
+                  {p.liveUrl ? (
+                    <a
+                      href={p.liveUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="text-sm px-4 py-2 bg-teal-500 text-slate-950 rounded-lg hover:bg-teal-400 font-semibold transition"
+                    >
+                      {p.liveLabel} ↗
+                    </a>
+                  ) : p.statusNote ? (
+                    <span className="text-xs px-3.5 py-2 rounded-lg border border-amber-400/50 bg-amber-400/10 text-amber-200 font-semibold">
+                      {p.statusNote}
+                    </span>
+                  ) : null}
+                  {p.demo && (
+                    <button
+                      type="button"
+                      onClick={() => setOpenDemo(isOpen ? null : p.title)}
+                      className={`text-sm px-3.5 py-2 rounded-lg border font-medium transition ${
+                        isOpen
+                          ? "border-amber-400 bg-amber-400/15 text-amber-200"
+                          : "border-slate-600 text-slate-200 hover:border-teal-400 hover:text-teal-300"
+                      }`}
+                    >
+                      {isOpen ? "Hide Demo" : "Demo Login"}
+                    </button>
+                  )}
+                  {p.github && (
+                    <a
+                      href={p.github}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="text-sm px-4 py-2 border border-teal-500 text-teal-300 rounded-lg hover:bg-teal-500 hover:text-slate-950 font-medium transition"
+                    >
+                      GitHub
+                    </a>
+                  )}
                 </div>
 
                 {/* Safe Collapsible Demo Credentials */}

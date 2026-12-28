@@ -25,6 +25,7 @@ dist-ssr
 
 # Never commit local credentials or separate sub-project repositories
 email or password all project.txt
+demopassoremail.txt
 .env
 .env.*
 !.env.example
@@ -33,3 +34,12 @@ library/
 food card/
 software/
 desktop/
+E-commerce Marketplace/
+Ludo Boss/
+CodeForge/
+DataCore DB/
+FlashKV/
+MundPilot AI/
+SeekSphere/
+Instagram Clone/
+WhatsApp Clone/

@@ -1,8 +1,8 @@
 const STATS = [
-  { value: "4", label: "Full-Stack PWAs Shipped" },
-  { value: "148+", label: "Secured REST API Routes" },
-  { value: "56+", label: "PostgreSQL Tables & Constraints" },
-  { value: "v2.0", label: "As-Built BRD & DFD Docs" },
+  { value: "13", label: "Full-Stack Projects Shipped" },
+  { value: "280+", label: "APIs, SSE & RESP2 Endpoints" },
+  { value: "130+", label: "PostgreSQL Tables & RLS" },
+  { value: "v2.0", label: "As-Built BRD & DFD Specs" },
 ];
 
 const STACK_LAYERS = [
@@ -44,7 +44,10 @@ export default function About() {
             React PWA + Node.js/Express + PostgreSQL
           </span>{" "}
           platforms — covering multi-business accounting, real-time WhatsApp
-          automation, library finance/inventory, and digital food ordering.
+          automation, library finance/inventory, digital food ordering, plus a
+          Zero-SaaS engineering suite (E-Commerce Marketplace, SSE Chat, Social
+          Feed, BM25 Search, AI Agents/RAG, Redis-compatible KV, SQL DB Engine,
+          C Compiler VM &amp; Ludo Game).
         </p>
 
         <p className="text-slate-400 leading-relaxed mb-8">
