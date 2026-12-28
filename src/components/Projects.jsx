@@ -30,6 +30,13 @@ const PROJECTS = [
     liveUrl: import.meta.env.VITE_MY_BUSINESS_URL || "https://my-business-app-thsj.onrender.com",
     liveLabel: "Open Login",
     github: "https://github.com/raveenwebdeveloper/My-Business",
+    downloads: [
+      {
+        label: "Windows EXE (82 MB)",
+        url: "https://github.com/raveenwebdeveloper/My-Business/releases/download/v1.0.0/My-Business-Setup-1.0.0.exe",
+        tone: "win",
+      },
+    ],
     demo: {
       role: "Demo Hotel Manager",
       email: "demo@mybusiness.local",
@@ -53,6 +60,13 @@ const PROJECTS = [
     liveUrl: import.meta.env.VITE_SOFTWARE_URL || "https://bulk-sender-app.onrender.com",
     liveLabel: "Open Login",
     github: "https://github.com/raveenwebdeveloper/Bulk-Sender-Software",
+    downloads: [
+      {
+        label: "Windows EXE (121 MB)",
+        url: "https://github.com/raveenwebdeveloper/Bulk-Sender-Software/releases/download/v1.0.0/Bulk-Sender-Setup-1.0.0.exe",
+        tone: "win",
+      },
+    ],
     demo: {
       role: "Demo Operator",
       email: "demo@bulksender.local",
@@ -76,6 +90,13 @@ const PROJECTS = [
     liveUrl: import.meta.env.VITE_LIBRARY_URL || "https://library-app-thwu.onrender.com",
     liveLabel: "Open Login",
     github: "https://github.com/raveenwebdeveloper/Library",
+    downloads: [
+      {
+        label: "Windows EXE (82 MB)",
+        url: "https://github.com/raveenwebdeveloper/Library/releases/download/v1.0.0/Library-Setup-1.0.0.exe",
+        tone: "win",
+      },
+    ],
     demo: {
       role: "Demo Librarian",
       email: "demo@library.local",
@@ -255,28 +276,20 @@ const PROJECTS = [
       "Free Spin Wheel rewards, Friend search/add/invite, online turn timer, Match History, Coins/Diamonds wallet & Admin report resolution.",
     ],
     stack: ["JavaScript", "React 19", "Node.js", "PostgreSQL", "Capacitor", "Android APK"],
-    liveUrl: "https://github.com/raveenwebdeveloper/Ludo-Boss/actions",
-    liveLabel: "Download APK",
     github: "https://github.com/raveenwebdeveloper/Ludo-Boss",
+    downloads: [
+      {
+        label: "Download Android APK (4 MB)",
+        url: "https://github.com/raveenwebdeveloper/Ludo-Boss/releases/download/v1.0.0/Ludo-Boss-Offline.apk",
+        tone: "apk",
+      },
+    ],
   },
-];
-
-const FILTERS = [
-  { key: "all", label: "All Projects (13)" },
-  { key: "flagship", label: "Business Flagships (4)" },
-  { key: "zerosaas", label: "Zero-SaaS & Clones (9)" },
 ];
 
 export default function Projects() {
   const [openDemo, setOpenDemo] = useState(null);
   const [copiedKey, setCopiedKey] = useState("");
-  const [filter, setFilter] = useState("all");
-
-  const visibleProjects = PROJECTS.filter((p) => {
-    if (filter === "flagship") return Boolean(p.demo);
-    if (filter === "zerosaas") return !p.demo;
-    return true;
-  });
 
   const copyValue = async (key, text) => {
     try {
@@ -293,32 +306,16 @@ export default function Projects() {
       <h2 className="text-3xl sm:text-4xl font-bold text-center mb-4 text-white">
         Featured Projects
       </h2>
-      <p className="text-slate-400 text-center max-w-2xl mx-auto mb-8 text-sm sm:text-base">
+      <p className="text-slate-400 text-center max-w-2xl mx-auto mb-14 text-sm sm:text-base">
         Thirteen full-stack platforms built with React, TypeScript/JavaScript,
         Node.js/Express, and PostgreSQL — backed by BRD &amp; DFD specs. Twelve
         web apps are deployed live 24×7 on Render + Neon, and Ludo Boss ships as
-        a free offline Android APK built with Capacitor + GitHub Actions.
+        a direct-download offline Android APK (plus Windows PC installers for
+        three flagship business platforms).
       </p>
 
-      <div className="flex flex-wrap justify-center gap-2.5 mb-12">
-        {FILTERS.map((f) => (
-          <button
-            key={f.key}
-            type="button"
-            onClick={() => setFilter(f.key)}
-            className={`px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border transition ${
-              filter === f.key
-                ? "bg-teal-500 text-slate-950 border-teal-400"
-                : "bg-slate-900/80 text-slate-300 border-slate-700 hover:border-teal-400 hover:text-teal-300"
-            }`}
-          >
-            {f.label}
-          </button>
-        ))}
-      </div>
-
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-        {visibleProjects.map((p) => {
+        {PROJECTS.map((p) => {
           const isOpen = openDemo === p.title;
           return (
             <article
@@ -418,6 +415,20 @@ export default function Projects() {
                       GitHub
                     </a>
                   )}
+                  {(p.downloads || []).map((dl) => (
+                    <a
+                      key={dl.url}
+                      href={dl.url}
+                      download
+                      className={`text-sm px-4 py-2 rounded-lg font-semibold transition inline-flex items-center gap-1.5 ${
+                        dl.tone === "apk"
+                          ? "bg-emerald-500 text-slate-950 hover:bg-emerald-400"
+                          : "bg-indigo-500 text-white hover:bg-indigo-400"
+                      }`}
+                    >
+                      ⬇ {dl.label}
+                    </a>
+                  ))}
                 </div>
 
                 {/* Safe Collapsible Demo Credentials */}
