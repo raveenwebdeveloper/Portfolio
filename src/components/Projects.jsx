@@ -32,6 +32,11 @@ const PROJECTS = [
     github: "https://github.com/raveenwebdeveloper/My-Business",
     downloads: [
       {
+        label: "Android APK (2.6 MB)",
+        url: "https://github.com/raveenwebdeveloper/Portfolio/releases/download/downloads/My-Business-Android-1.0.0.apk",
+        tone: "apk",
+      },
+      {
         label: "Windows EXE (82 MB)",
         url: "https://github.com/raveenwebdeveloper/Portfolio/releases/download/downloads/My-Business-Setup-1.0.0.exe",
         tone: "win",
@@ -62,6 +67,11 @@ const PROJECTS = [
     github: "https://github.com/raveenwebdeveloper/Bulk-Sender-Software",
     downloads: [
       {
+        label: "Android APK (1.3 MB)",
+        url: "https://github.com/raveenwebdeveloper/Bulk-Sender-Software/releases/download/v1.0.0/Bulk-Sender-Android-1.0.0.apk",
+        tone: "apk",
+      },
+      {
         label: "Windows EXE (121 MB)",
         url: "https://github.com/raveenwebdeveloper/Bulk-Sender-Software/releases/download/v1.0.0/Bulk-Sender-Setup-1.0.0.exe",
         tone: "win",
@@ -91,6 +101,11 @@ const PROJECTS = [
     liveLabel: "Open Login",
     github: "https://github.com/raveenwebdeveloper/Library",
     downloads: [
+      {
+        label: "Android APK (1.3 MB)",
+        url: "https://github.com/raveenwebdeveloper/Library/releases/download/v1.0.0/Library-Android-1.0.0.apk",
+        tone: "apk",
+      },
       {
         label: "Windows EXE (82 MB)",
         url: "https://github.com/raveenwebdeveloper/Library/releases/download/v1.0.0/Library-Setup-1.0.0.exe",
@@ -309,9 +324,8 @@ export default function Projects() {
       <p className="text-slate-400 text-center max-w-2xl mx-auto mb-14 text-sm sm:text-base">
         Thirteen full-stack platforms built with React, TypeScript/JavaScript,
         Node.js/Express, and PostgreSQL — backed by BRD &amp; DFD specs. Twelve
-        web apps are deployed live 24×7 on Render + Neon, and Ludo Boss ships as
-        a direct-download offline Android APK (plus Windows PC installers for
-        three flagship business platforms).
+        web apps are deployed live 24×7 on Render + Neon, with direct-download
+        Android APKs (4 apps) and Windows PC installers (3 desktop apps).
       </p>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
