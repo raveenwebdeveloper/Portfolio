@@ -319,7 +319,7 @@ export default function Projects() {
   return (
     <section id="projects" className="section">
       <h2 className="text-3xl sm:text-4xl font-bold text-center mb-4 text-white">
-        Featured Projects
+        Projects
       </h2>
       <p className="text-slate-400 text-center max-w-2xl mx-auto mb-14 text-sm sm:text-base">
         Thirteen full-stack platforms built with React, TypeScript/JavaScript,
